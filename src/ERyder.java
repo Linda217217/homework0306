@@ -26,9 +26,20 @@ public class ERyder {
        System.out.println("isAvailable: "+isAvailable);
        System.out.println("kmDriven: "+kmDriven+"km");
     }
+
+
+    public String getBikeID() {
+        return bikeID;
+    }
+
     public void setBikeID(String bikeID) {
         this.bikeID = bikeID;
     }
+
+    public int getBatteryLevel() {
+        return batteryLevel;
+    }
+
     public void setBatteryLevel(int batteryLevel) {
        if(batteryLevel>=0&&batteryLevel<=100) {
            this.batteryLevel = batteryLevel;
@@ -37,9 +48,18 @@ public class ERyder {
        }
     }
 
-    public void setAvailable(boolean available) {
-        isAvailable = available;
+    public boolean isAvailable() {
+        return isAvailable;
     }
+
+    public void setAvailable(boolean available) {
+       this.isAvailable = available;
+    }
+
+    public double getKmDriven() {
+        return kmDriven;
+    }
+
     public void setKmDriven(double kmDriven) {
         this.kmDriven = kmDriven;
     }
@@ -54,5 +74,7 @@ public class ERyder {
         eryder2.setAvailable(false);
         eryder2.setKmDriven(12.3);
         eryder2.printBikeDetails();
+
+
     }
 }
